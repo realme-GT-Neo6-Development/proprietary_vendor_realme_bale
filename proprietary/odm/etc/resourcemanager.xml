@@ -355,6 +355,9 @@
                 <custom-config key="4ch-aec-mic">
                     <ec_enable>1</ec_enable>
                 </custom-config>
+                <custom-config key="vr-mic">
+                    <snd_device_name>handset-mic-vr</snd_device_name>
+                </custom-config>
             </usecase>
             <ec_rx_device>
                 <id>PAL_DEVICE_OUT_HANDSET</id>

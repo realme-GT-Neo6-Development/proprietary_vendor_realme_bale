@@ -6,9 +6,9 @@
   },
 
   "mode_type_list":{
-    "rear_wide":["video_mode", "photo_mode", "super_text_mode", "macro_mode", "fastvideo_mode", "professional_mode", "movie_mode", "long_exposure_mode", "street_mode"],
-    "rear_main":["video_mode", "photo_mode", "super_text_mode", "fastvideo_mode", "professional_mode", "id_photo_mode", "slowvideo_mode", "movie_mode", "xpan_mode", "panorama_mode", "street_mode", "long_exposure_mode", "high_definition_mode"],
-    "rear_tele":["professional_mode", "movie_mode", "photo_mode"],
+    "rear_wide":["video_mode", "photo_mode", "super_text_mode", "macro_mode", "fastvideo_mode", "professional_mode", "master_video_mode", "long_exposure_mode", "street_mode"],
+    "rear_main":["video_mode", "photo_mode", "super_text_mode", "fastvideo_mode", "professional_mode", "id_photo_mode", "slowvideo_mode", "master_video_mode", "xpan_mode", "panorama_mode", "street_mode", "long_exposure_mode", "high_definition_mode"],
+    "rear_tele":["professional_mode", "master_video_mode", "photo_mode"],
     "front_main":["video_mode", "photo_mode", "portrait_mode", "fastvideo_mode", "id_photo_mode", "night_mode", "panorama_mode"],
     "rear_main_front_main":["multi_camera_mode"],
     "rear_microscope":["microscope_capture_mode", "microscope_video_mode"],
@@ -71,7 +71,7 @@
       }
     },
 
-    "movie_mode":{
+    "master_video_mode":{
       "stabilization":{
         "video_stabilization":"80a4"
       }
@@ -102,7 +102,7 @@
     "microscope_video_mode":"800b",
     "macro_mode":"80A6",
     "xpan_mode":"80AC",
-    "movie_mode":"80A3",
+    "master_video_mode":"80A3",
     "long_exposure_mode":"80AA",
     "tilt_shift_mode":"8001",
     "street_mode": "8001",
@@ -433,7 +433,7 @@
     }
   },
 
-  "movie_mode_featureTable":{
+  "master_video_mode_featureTable":{
       "rear_tele":{
         "flash/[off,torch]":["0", "0", "0"],
         "focus/[1,3,4]":["0", "0", "0"],
